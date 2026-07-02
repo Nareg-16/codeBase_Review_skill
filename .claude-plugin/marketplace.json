@@ -1,0 +1,17 @@
+{
+  "name": "production-readiness-marketplace",
+  "owner": {
+    "name": "Nareg Marashlian"
+  },
+  "metadata": {
+    "description": "A marketplace hosting the production-readiness plugin: review a whole system, then harden it with tests."
+  },
+  "plugins": [
+    {
+      "name": "production-readiness",
+      "source": "./production-readiness",
+      "description": "Whole-product audit (security, AI/LLM, scalability, reliability, UX + roadmap) plus a test-writing skill to harden what the audit flags. Read-only review; write-only tests.",
+      "version": "0.1.0"
+    }
+  ]
+}

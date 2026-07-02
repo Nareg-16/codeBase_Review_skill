@@ -1,0 +1,19 @@
+{
+  "name": "production-readiness",
+  "version": "0.1.0",
+  "description": "Audit a whole product across every surface (marketing, app, admin, backend, AI/LLM, data, infra), then write the tests to harden it. A read-only review-and-harden toolkit for taking an early-stage codebase to scale.",
+  "author": {
+    "name": "Nareg Marashlian"
+  },
+  "keywords": [
+    "audit",
+    "code-review",
+    "security",
+    "ai",
+    "llm",
+    "prompt-injection",
+    "scalability",
+    "testing",
+    "production-readiness"
+  ]
+}
