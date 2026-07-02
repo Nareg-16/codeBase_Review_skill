@@ -9,8 +9,8 @@ whole-system audit plus a test-writing skill to harden what the audit flags.
 In any Claude Code session:
 
 ```
-/plugin marketplace add <your-git-host>/production-readiness
-/plugin install production-readiness@production-readiness-marketplace
+/plugin marketplace add Nareg-16/codeBase_Review_skill
+/plugin install production-readiness@codebase-review
 ```
 
 The first line registers this repo as a marketplace; the second installs the
